@@ -1,0 +1,16 @@
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/bin/Debug/net11.0/OnlyHorseFans
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/bin/Debug/net11.0/OnlyHorseFans.deps.json
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/bin/Debug/net11.0/OnlyHorseFans.runtimeconfig.json
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/bin/Debug/net11.0/OnlyHorseFans.runtimeconfig.dev.json
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/bin/Debug/net11.0/OnlyHorseFans.dll
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/bin/Debug/net11.0/OnlyHorseFans.pdb
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.AssemblyInfoInputs.cache
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.AssemblyInfo.cs
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.csproj.CoreCompileInputs.cache
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.dll
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/refint/OnlyHorseFans.dll
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.pdb
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHorseFans.genruntimeconfig.cache
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/ref/OnlyHorseFans.dll
+/Users/sasa/eschola/OnlyHorseFans/OnlyHorseFans/obj/Debug/net11.0/OnlyHors.7636B2CA.Up2Date
